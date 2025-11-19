@@ -31,8 +31,8 @@
         "ext-mbstring": "*",
         "brick/math": "^0.11|^0.12",
         "egulias/email-validator": "^3.2.5|^4.0",
-        "hypervel/support": "^0.3",
-        "hypervel/translation": "^0.3"
+        "hypervel/support": "dev-edge-hyperf3.2",
+        "hypervel/translation": "dev-edge-hyperf3.2"
     },
     "config": {
         "sort-packages": true
